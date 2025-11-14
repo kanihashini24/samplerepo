@@ -1,0 +1,20 @@
+from tkinter import *  
+  
+top = Tk()  
+top.geometry("300x200")  
+  
+labelframe1 = LabelFrame(top, text="Positive Comments")  
+labelframe1.pack(fill="both", expand="yes")  
+  
+toplabel = Label(labelframe1, text="Place to put the positive comments")  
+toplabel.pack()  
+toplabel2 = Entry()  
+toplabel2.pack()
+  
+labelframe2 = LabelFrame(top, text = "Negative Comments")  
+labelframe2.pack(fill="both", expand = "yes")  
+  
+bottomlabel = Label(labelframe1,text = "Place to put the negative comments")  
+bottomlabel.pack()  
+  
+top.mainloop()  
